@@ -1,0 +1,1 @@
+Žaidimui komandos narių sukurti asset'ai.
