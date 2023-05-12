@@ -1,4 +1,4 @@
-Pagrindinė žaidimo mechanika - kliūčių-kirminų pozicijos keitimas naudojant knygų objektus. Kirminų kitimas įgyvendintas naudojant Unity esančius animacijos įrankius. Jas galima rasti 
+Pagrindinė žaidimo mechanika - kliūčių-kirminų pozicijos keitimas naudojant knygų objektus. Kirminų kitimas įgyvendintas naudojant Unity esančius animacijos įrankius. Jas galima rasti people-in-STEM/Assets/Animations aplanke.
 
 # worm_move_up.anim
 
