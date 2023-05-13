@@ -11,7 +11,7 @@ Pagal jį yra sukurti knygų tipai, kurie keičiami ant vieno prefabo(scenoje ne
 
 ## BookSpawn.cs
 
-Scriptas naudojamas saugoti, išmesti ir gauti zaidejo paimtą knygą bei jos informaciją.
+Scriptas naudojamas saugoti, išmesti ir gauti žaidejo paimtą knygą, bei jos informaciją.
 
 ## Item.cs
 
