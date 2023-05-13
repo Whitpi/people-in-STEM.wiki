@@ -10,6 +10,10 @@ Patalpinti: people-in-STEM/Assets/Scripts/BookPickup/
 
 ## Item.cs
 
+## BookSound.cs
+
+Script'u paleidžiamas garsas, kuomet žaidimo eigoje peliuko objektas susiduria su paimama knyga.
+
 # Meniu script'ai
 
 Patalpinti: people-in-STEM/Assets/Scripts/Menus/
