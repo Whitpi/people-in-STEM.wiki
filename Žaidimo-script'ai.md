@@ -56,7 +56,8 @@ Patalpinti: people-in-STEM/Assets/Scripts/worms/
 
 Script'as aprašantis kirminų objektų elgesį. Lygio pradžioje nustato animacijas valdantį Animator komponentą. Žaidėjo objektui susidūrus su kirmino objektu tikrina, ar žaidėjo peliukas su savimi turi knygą, nustatydamas knygos objektą į _heldBook_ kintamajį:
 
-`if (collision.gameObject.TryGetComponent(out playerWormMove foundPWM))
+`       
+if (collision.gameObject.TryGetComponent(out playerWormMove foundPWM))
         {
             heldBook = foundPWM.GetHeldBook();
             playerBookIcon = foundPWM.GetHeldBookIcon();
@@ -66,7 +67,8 @@ Script'as aprašantis kirminų objektų elgesį. Lygio pradžioje nustato animac
                 move = true;
             else
                 move = false;
-        }`
+        }
+`
 
 Vėliau naudojant switch-case operatorių tikrinama kokios spalvos yra veikėjo laikoma knyga ir atitinkamai parenkama kirmino kitimo animacija, pvz.:
 
