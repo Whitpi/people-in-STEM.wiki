@@ -15,4 +15,7 @@ Peliuko užlipimo ant knygos garsas: [Retro Bonus Pickup SFX](https://freesound.
 
 Žaidimo muzika: [In the library](https://pixabay.com/music/solo-piano-in-the-library-142591/) sukurta pixabay vartotojo [PianoAmor](https://pixabay.com/users/pianoamor-28628048/).
 
+Žaidimo laimėjimo garsas: [Wind chimes](https://mixkit.co/free-sound-effects/win/)
+
+Kirmino pajudėjimo garsas: [Whoosh_rope](https://freesound.org/people/Nox_Sound/sounds/473583/) sukurtas vartotojo [Nox_Sound](https://freesound.org/people/Nox_Sound/)
 
