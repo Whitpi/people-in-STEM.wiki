@@ -23,4 +23,6 @@ Visi sūrio formos meniu mygtukai taip pat atspindi pagrindinį žaidimo tikslą
 Žaidimo gale žaidėją pasitinka pasveikinimo ekranas, kuriame matomaa peliukas pasiekęs savo tikslą.
 ![congratulations](https://github.com/Whitpi/people-in-STEM/assets/126417899/865b1496-2a99-4dd4-986a-5ba78384fba4)
 
+Žaidėjo instrukcijos perteikiamos naudojant kai kuriuos asset'us sukurtus kitoms žaidimo dalims pridedant instrukcines rodykles ir mygtukų iliustracijas.
+![instrukcijos](https://github.com/Whitpi/people-in-STEM/assets/126417899/3898bdbf-d94b-425d-bb4c-4386f3459878)
 
