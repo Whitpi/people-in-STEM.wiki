@@ -26,3 +26,38 @@ Visi sūrio formos meniu mygtukai taip pat atspindi pagrindinį žaidimo tikslą
 Žaidėjo instrukcijos perteikiamos naudojant kai kuriuos asset'us sukurtus kitoms žaidimo dalims pridedant instrukcines rodykles ir mygtukų iliustracijas.\
 ![instrukcijos](https://github.com/Whitpi/people-in-STEM/assets/126417899/3898bdbf-d94b-425d-bb4c-4386f3459878)
 
+# Lygių asset'ai
+Žaidimo lygiams kurti buvo nupiešti įvairūs baldai, grindys, knygos.\
+Knygų lentynos:
+
+![lentyna su kopeciomis](https://github.com/Whitpi/people-in-STEM/assets/126416865/069bb12b-ed41-4b01-a3e9-a5f436d9523b)
+![lentyna 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/9ddc1cf2-9679-4b8b-9847-7dd053e3ed07)
+![lentyna 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/7fae140a-ef74-42ba-abd5-26a7582596e9)
+![lentyna 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/774a739a-2c34-4efc-bb3f-355efd53d23c)
+![lentynos nugara 4](https://github.com/Whitpi/people-in-STEM/assets/126416865/8a2844f2-ca78-4fb6-bcfb-c42568976f4b)
+![lentynos nugara 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/7ac4b0f7-57cb-43d0-9f4e-f3b7be0abff5)
+![lentynos nugara 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/f221b8b1-6583-410f-a097-b0d5bc20854a)
+![lentynos nugara 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/33e2e218-5d48-4b1c-a20c-51fa10628b49)
+
+
+![plona lentyna 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/8dcba77e-0a52-444c-838e-91c8321aeb3d)
+![plona lentyna 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/d72f0306-6404-48e5-8c6b-399bcc2c6c2f)
+![plona lentyna 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/17aee9a3-cd2f-44c4-ba07-fa1da6d33c1e)
+![plonos lentynos nugara 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/69f3ce29-2950-42a3-a686-437be7cb058b)
+![plonos lentynos nugara 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/6c60d2b4-1797-4750-8abd-be0c8aa85810)
+![plonos lentynos nugara 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/7d6648aa-c295-4525-9d15-d2376ff18dac)
+Šoninės lentynos:
+![šoninė lentyna ilga 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/96c9080b-4abf-4afe-aaa0-063e366f3584)
+![šoninė lentyna ilga 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/b630749d-50a1-4f2c-8ca9-7a20a112764d)
+![šoninė lentyna ilga](https://github.com/Whitpi/people-in-STEM/assets/126416865/6438e9e2-966f-4a9e-b539-3c13f2ff5199)
+![šoninė lentyna kampas](https://github.com/Whitpi/people-in-STEM/assets/126416865/f8d86dfd-bece-4dc5-9486-f95307b5cddf)
+![šoninė lentyna](https://github.com/Whitpi/people-in-STEM/assets/126416865/f14b46ef-1e98-457f-b234-d3fa3926b80e)
+![kampinė lentyna](https://github.com/Whitpi/people-in-STEM/assets/126416865/04cb5b72-772a-4074-94f5-9c57846953fe)
+![šoninė lentyna 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/4c21b8e7-0642-4a07-81eb-76a90c94bd7e)
+![šoninė lentyna 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/e2705a70-40b8-4843-8fa2-3342622041c6)
+
+Laiptai:
+![Laiptai](https://github.com/Whitpi/people-in-STEM/assets/126416865/77e4406c-cd2f-4ca4-bab2-86443a32c6bb)
+
+Grindys:
+![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)
