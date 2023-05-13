@@ -13,4 +13,6 @@ Paaiškinamuosiuose, ilgesniuose tekstuose naudotas [Fletcher-Gothic](https://ww
 
 Peliuko užlipimo ant knygos garsas: [Retro Bonus Pickup SFX](https://freesound.org/people/suntemple/sounds/253172/) sukurtas Freesound vartotojo [suntemple](https://freesound.org/people/suntemple/).
 
+Žaidimo muzika: [In the library](https://pixabay.com/music/solo-piano-in-the-library-142591/) sukurta pixabay vartotojo [PianoAmor](https://pixabay.com/users/pianoamor-28628048/).
+
 
