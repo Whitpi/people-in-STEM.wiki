@@ -72,9 +72,11 @@ if (collision.gameObject.TryGetComponent(out playerWormMove foundPWM))
 
 Vėliau naudojant switch-case operatorių tikrinama kokios spalvos yra veikėjo laikoma knyga ir atitinkamai parenkama kirmino kitimo animacija, pvz.:
 
-```switch (heldBook.BookType)
+```
+switch (heldBook.BookType)
             {
                 case Book.BookTypes.Blue:
                     wormAnimator.SetTrigger("worm_tail_left");
                     break;
-            }```
+            }
+```
