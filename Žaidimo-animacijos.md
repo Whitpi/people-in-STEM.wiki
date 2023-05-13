@@ -1,7 +1,7 @@
 Pagrindinė žaidimo mechanika - kliūčių-kirminų pozicijos keitimas naudojant knygų objektus. Kirminų kitimas įgyvendintas naudojant Unity esančius animacijos įrankius. Jas galima rasti people-in-STEM/Assets/Animations aplanke.
 
 Kirminų animacijos buvo kuriamos naudojant karkaso principą. Kaulais (angl. bone) buvo sukuriamas pats karkasas, kurį judinant buvo galima judinti ir kirmino sprite'o geometriją. Tada kiekvienam kaului buvo suteikiamas svoris (angl. weight) - t.y. kurią kirmino geometriją, kiek stipriai kiekvienas kaulas paveiks, kai jis bus judinamas.<br>
-Kaulai su svoriais atrodė taip:<br>
+Kaulai su svoriais atrodė taip:<br><br>
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/8149d681-0d60-4ed5-8732-8b1e0736f0c8)
 <br>
 Turint karkasą buvo galima animuoti. Su animacijos įrankiu buvo suanimuotos 3 kirminų animacijos kadrų principų. Tada kiekviena animacija buvo priskirta skirtingų spalvų knygoms.
