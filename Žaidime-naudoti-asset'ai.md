@@ -4,7 +4,8 @@ Asset'ai naudoti kuriant žaidimą rasti laisvai prieinami internete.
 
 Žaidimo UI elementuose naudotas [Old English Gothic Pixel Font](https://www.fontspace.com/old-english-gothic-pixel-font-f83405) šriftas suprojektuotas ColorSwitchFan25.
 
-![image](https://github.com/Whitpi/people-in-STEM/assets/126417899/1e674f19-c37d-4f61-b4ec-a946601c039a)
+![Screenshot 2023-05-13 162007](https://github.com/Whitpi/people-in-STEM/assets/126417899/31e92e31-1c50-4b9f-ac8b-83aab6750a82)
+
 
 Paaiškinamuosiuose, ilgesniuose tekstuose naudotas [Fletcher-Gothic](https://www.fontspace.com/fletcher-gothic-font-f174) šriftas suprojektuotas Alan Carr'o.
 
