@@ -6,10 +6,16 @@ Patalpinti: people-in-STEM/Assets/Scripts/BookPickup/
 
 ## Book.cs
 
+Scriptas naudojamas saugoti knygos informacija. Saugoma knygos tipas, pavadinimas, sprite zaidime, sprite UI.
+Pagal jį yra sukurti knygų tipai, kurie keičiami ant vieno prefabo(scenoje neesančio gameObject) knygos.
 
 ## BookSpawn.cs
 
+Scriptas naudojamas saugoti, išmesti ir gauti zaidejo paimtą knygą bei jos informaciją.
+
 ## Item.cs
+
+Scriptas reikalingas atnaujinti saugomos knygos prefabo(scenoje neesančio gameObject) informaciją į tokią kokia yra saugojama Book.cs scripte sukurtame scriptableObjekte.
 
 ## BookSound.cs
 
