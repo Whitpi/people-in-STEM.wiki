@@ -39,7 +39,7 @@ Patalpinti: people-in-STEM/Assets/Scripts/Movements/
 Šis script'as skirtas veikėjo perėjimui į kitą lygį, jam pasiekus einamojo lygio finišo laiptus. Šiam script'ui reikia įvesti elementą, su kuriuo susidūrus veikėjus būtų pereinama į kitą lygį bei kito lygio pavadinimas.
 
 ## WallAppear.cs
-
+Šis script'as skirtas tam, kad įėjus į lygį, atsirastų nematoma siena, kuri neleistų išeiti už lygio ribų.
 ## playerWormMove.cs
 
 # Ne žaidėjo valdomų veikėjų (NPC) script'ai
@@ -47,7 +47,7 @@ Patalpinti: people-in-STEM/Assets/Scripts/Movements/
 Patalpinti: people-in-STEM/Assets/Scripts/NPC/
 
 ## NPC.cs
-
+Šis script'as skirtas sąveikai su NPC (nevaldomu veikėju), kuris mūsų atveju yra vaiduokliukas. Šis script'as tikrina ar žaidėjas yra arti NPC, jei taip atidaroma dialogo dėžė. Dialoge tekstas rašomas po vieną raidę naudojant metodą IEnumerator Typing().
 # Kirminų script'ai
 
 Patalpinti: people-in-STEM/Assets/Scripts/worms/
