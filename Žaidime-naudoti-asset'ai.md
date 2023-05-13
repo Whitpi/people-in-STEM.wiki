@@ -9,5 +9,8 @@ Asset'ai naudoti kuriant žaidimą rasti laisvai prieinami internete.
 
 Paaiškinamuosiuose, ilgesniuose tekstuose naudotas [Fletcher-Gothic](https://www.fontspace.com/fletcher-gothic-font-f174) šriftas suprojektuotas Alan Carr'o.
 
+# Garsai
+
+Peliuko užlipimo ant knygos garsas: [Retro Bonus Pickup SFX](https://freesound.org/people/suntemple/sounds/253172/) sukurtas Freesound vartotojo [suntemple](https://freesound.org/people/suntemple/).
 
 
