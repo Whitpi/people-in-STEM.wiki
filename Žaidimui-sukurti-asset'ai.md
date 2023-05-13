@@ -59,6 +59,12 @@ Laiptai:\
 
 Grindys:\
 ![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)
+Knygos skirtos duoti kirminams:\
+![special book 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/0744f6b5-0bcf-4513-a440-1d1a395079a0)
+![special book](https://github.com/Whitpi/people-in-STEM/assets/126416865/50918490-a498-4296-8f9e-0f460e3decba)
+![special book 4](https://github.com/Whitpi/people-in-STEM/assets/126416865/429eb754-2a34-4ff6-958b-46d2a12e1bb1)
+![special book 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/be36d878-11bb-485a-8ce5-dfb4675385e6)
+
 # NPC vaiduokliuko dizainas.
 Nusprendėme jog mūsų žaidime NPC (žaidėjo nevaldomas veikėjas) bus vaiduokliukas peliukas, kuris suteiks kelis patarimus žaidėjui.\
 ![vaiduokliukas](https://github.com/Whitpi/people-in-STEM/assets/126416865/58e90d7d-ed2c-41f4-bc73-159c376c91e8)
