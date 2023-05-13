@@ -37,6 +37,7 @@ Patalpinti: people-in-STEM/Assets/Scripts/Movements/
 ## BoxConundrum.cs
 
 ## NextLevel.cs
+Šis script'as skirtas veikėjo perėjimui į kitą lygį, jam pasiekus einamojo lygio finišo laiptus. Šiam script'ui reikia įvesti elementą, su kuriuo susidūrus veikėjus būtų pereinama į kitą lygį bei kito lygio pavadinimas.
 
 ## WallAppear.cs
 
