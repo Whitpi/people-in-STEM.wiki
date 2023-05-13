@@ -28,7 +28,7 @@ Visi sūrio formos meniu mygtukai taip pat atspindi pagrindinį žaidimo tikslą
 
 # Lygių asset'ai
 Žaidimo lygiams kurti buvo nupiešti įvairūs baldai, grindys, knygos.\
-Knygų lentynos:
+Knygų lentynos:\
 
 ![lentyna su kopeciomis](https://github.com/Whitpi/people-in-STEM/assets/126416865/069bb12b-ed41-4b01-a3e9-a5f436d9523b)
 ![lentyna 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/9ddc1cf2-9679-4b8b-9847-7dd053e3ed07)
@@ -46,7 +46,7 @@ Knygų lentynos:
 ![plonos lentynos nugara 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/69f3ce29-2950-42a3-a686-437be7cb058b)
 ![plonos lentynos nugara 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/6c60d2b4-1797-4750-8abd-be0c8aa85810)
 ![plonos lentynos nugara 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/7d6648aa-c295-4525-9d15-d2376ff18dac)
-Šoninės lentynos:
+Šoninės lentynos:\
 ![šoninė lentyna ilga 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/96c9080b-4abf-4afe-aaa0-063e366f3584)
 ![šoninė lentyna ilga 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/b630749d-50a1-4f2c-8ca9-7a20a112764d)
 ![šoninė lentyna ilga](https://github.com/Whitpi/people-in-STEM/assets/126416865/6438e9e2-966f-4a9e-b539-3c13f2ff5199)
@@ -56,8 +56,8 @@ Knygų lentynos:
 ![šoninė lentyna 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/4c21b8e7-0642-4a07-81eb-76a90c94bd7e)
 ![šoninė lentyna 3](https://github.com/Whitpi/people-in-STEM/assets/126416865/e2705a70-40b8-4843-8fa2-3342622041c6)
 
-Laiptai:
+Laiptai:\
 ![Laiptai](https://github.com/Whitpi/people-in-STEM/assets/126416865/77e4406c-cd2f-4ca4-bab2-86443a32c6bb)
 
-Grindys:
+Grindys:\
 ![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)
