@@ -22,3 +22,7 @@ Kirmino pajudėjimo garsas: [Whoosh_rope](https://freesound.org/people/Nox_Sound
 Peliuko vaikščiojimo garsas, buvo sukurtas naudojant [Footsteps_Wood_Walk](https://freesound.org/people/Nox_Sound/sounds/543685/), tačiau pagreitintai. Šio garso kūrėjas [Nox_Sound](https://freesound.org/people/Nox_Sound/).
 
 Daikto išmetimo garsas: [UI click](https://freesound.org/people/Ranner/sounds/487588/) sukurtas vartotojo [Ranner](https://freesound.org/people/Ranner/)
+
+Mygtukų paspaudimo garsas: [Videogame Menu BUTTON CLICK](https://freesound.org/people/Christopherderp/sounds/342200/) sukurtas vartotojo [Christopherderp](https://freesound.org/people/Christopherderp/).
+
+Daikto paėmimo garsas buvo sukurtas mūsų pačių.
