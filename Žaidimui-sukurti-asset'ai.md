@@ -2,7 +2,7 @@
 <br>
 #Žaidimo veikėjo peliuko asset'ai
 Kadangi žaidimo veikėjas turi judėti erdvėje, tam reikėjo 4 veikėjo asset'ų: iš priekio, nugaros ir 2-jų iš šonų. Pelytė judėdama erdvėje priklausant nuo judėjimo krypties keistųsi tarp tų 4 asset'ų. Pelytės 4 asset'ai atrodo taip:
-<div>
+<br><br>
 ![Pelyte](https://github.com/Whitpi/people-in-STEM/assets/126417431/b9e11e3e-8c48-42a6-8b74-bf5e14dcfea4)
 
 #Kirmino asset'as
