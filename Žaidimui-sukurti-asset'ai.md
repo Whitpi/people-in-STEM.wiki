@@ -11,3 +11,16 @@ Kirmino dizaino idėja buvo sukurti nesudėtingą dizainą, kurį būtų lengvą
 Rezultatas gavosi toks:
 <br><br>
 ![zalias kirminas](https://github.com/Whitpi/people-in-STEM/assets/126417431/a04fdfff-ba56-49d5-b095-dd9c926dbb3c)
+
+# Meniu asset'ai
+Pagrindiniam ir pauzės meniu sukurtas paveikslas atitinkantis jaukią žaidimo atmosferą bei pagrindines temas. Iš arčiau atvaizduoja pagrindinį žaidimo veikėją.
+![Meniu fonas](https://github.com/Whitpi/people-in-STEM/assets/126417899/6bc2f332-4824-44d7-9c22-c9efda08918a)
+
+Visi sūrio formos meniu mygtukai taip pat atspindi pagrindinį žaidimo tikslą - gauti sūrį bibliotekos viršuje. 
+![mygtukas_play](https://github.com/Whitpi/people-in-STEM/assets/126417899/89256275-6315-4b70-b308-3913445cccbe)
+![mygtukas_about](https://github.com/Whitpi/people-in-STEM/assets/126417899/2bf4a34d-6bfe-4b65-af2a-7df7e64652f7)
+
+Žaidimo gale žaidėją pasitinka pasveikinimo ekranas, kuriame matomaa peliukas pasiekęs savo tikslą.
+![congratulations](https://github.com/Whitpi/people-in-STEM/assets/126417899/865b1496-2a99-4dd4-986a-5ba78384fba4)
+
+
