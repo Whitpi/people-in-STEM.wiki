@@ -59,3 +59,7 @@ Laiptai:\
 
 Grindys:\
 ![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)
+# NPC vaiduokliuko dizainas.
+Nusprendėme jog mūsų žaidime NPC (žaidėjo nevaldomas veikėjas) bus vaiduokliukas peliukas, kuris suteiks kelis patarimus žaidėjui.\
+![vaiduokliukas](https://github.com/Whitpi/people-in-STEM/assets/126416865/58e90d7d-ed2c-41f4-bc73-159c376c91e8)
+
