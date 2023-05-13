@@ -19,3 +19,6 @@ Peliuko užlipimo ant knygos garsas: [Retro Bonus Pickup SFX](https://freesound.
 
 Kirmino pajudėjimo garsas: [Whoosh_rope](https://freesound.org/people/Nox_Sound/sounds/473583/) sukurtas vartotojo [Nox_Sound](https://freesound.org/people/Nox_Sound/)
 
+Peliuko vaikščiojimo garsas, buvo sukurtas naudojant [Footsteps_Wood_Walk](https://freesound.org/people/Nox_Sound/sounds/543685/), tačiau pagreitintai. Šio garso kūrėjas [Nox_Sound](https://freesound.org/people/Nox_Sound/).
+
+Daikto išmetimo garsas: [UI click](https://freesound.org/people/Ranner/sounds/487588/) sukurtas vartotojo [Ranner](https://freesound.org/people/Ranner/)
