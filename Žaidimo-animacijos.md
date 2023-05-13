@@ -1,6 +1,7 @@
 Pagrindinė žaidimo mechanika - kliūčių-kirminų pozicijos keitimas naudojant knygų objektus. Kirminų kitimas įgyvendintas naudojant Unity esančius animacijos įrankius. Jas galima rasti people-in-STEM/Assets/Animations aplanke.
 
 Visos animacijos padarytos taip, kad jas būtų galima pritaikyti visiems kirminams. Norint, kad animacija teisingai veiktų, nepriklausant nuo kirmino pozicijos ar pasisukimo scenoje. Suanimuotą kirmino elementą reikėtų padėti po tuščiu elementu ir erdvėje transformuoti ne suanimuotą kirminą, bet tą tuščią elementą. Taip išsprendžiama lokalių ir globalių koordinačių problemą taikant animacijas.
+<br>
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/2833d264-f30f-462f-94cf-5e29881e3e48)
 
 Visos kirminų animacijos taikomos tiesios formos kirminams.
