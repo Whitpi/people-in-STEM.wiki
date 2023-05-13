@@ -32,7 +32,9 @@ Tai pati žaidimo pradžia. Šiame lygyje nėra jokios kliūties. Jame žaidėja
 ### 5 lygio išplanavimas
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/a575b22a-88ce-4466-9c5e-c3d0732bec1d)
 ### Paslėptos knygos vieta
-![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/f6d7e416-a516-477e-9166-e55a5cbb481e)
+![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/af645328-4400-4b35-95bf-6dd37b310308)
+### Pajudėjęs į priekį kirminas
+![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/6a9507b9-4ab7-460b-892d-4d8a7f0a1409)
 # Sveikinimo langas
 Pasiekus laiptus paskutiniame lygyje išmetamas sveikinimo langas.
 ### Sveikinimo lango išvaizda
