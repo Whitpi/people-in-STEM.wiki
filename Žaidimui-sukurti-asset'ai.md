@@ -27,7 +27,7 @@ Visi sūrio formos meniu mygtukai taip pat atspindi pagrindinį žaidimo tikslą
 ![instrukcijos](https://github.com/Whitpi/people-in-STEM/assets/126417899/3898bdbf-d94b-425d-bb4c-4386f3459878)
 
 # Lygių asset'ai
-Žaidimo lygiams kurti buvo nupiešti įvairūs baldai, grindys, knygos.\
+Žaidimo lygiams kurti buvo nupiešti įvairūs baldai, grindys. Kadangi biblioteka yra apleista, spalvos yra šiek tiek išblukusios, grindys skylėtos, lentynose trūksta knygų.\
 Knygų lentynos:\
 ![lentyna su kopeciomis](https://github.com/Whitpi/people-in-STEM/assets/126416865/069bb12b-ed41-4b01-a3e9-a5f436d9523b)
 ![lentyna 1](https://github.com/Whitpi/people-in-STEM/assets/126416865/9ddc1cf2-9679-4b8b-9847-7dd053e3ed07)
