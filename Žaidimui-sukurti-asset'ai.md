@@ -58,7 +58,7 @@ Laiptai:\
 ![Laiptai](https://github.com/Whitpi/people-in-STEM/assets/126416865/77e4406c-cd2f-4ca4-bab2-86443a32c6bb)
 
 Grindys:\
-![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)
+![Grindys](https://github.com/Whitpi/people-in-STEM/assets/126416865/f7ae6bca-e645-480a-94f0-e9968971d5aa)\
 Knygos skirtos duoti kirminams:\
 ![special book 2](https://github.com/Whitpi/people-in-STEM/assets/126416865/0744f6b5-0bcf-4513-a440-1d1a395079a0)
 ![special book](https://github.com/Whitpi/people-in-STEM/assets/126416865/50918490-a498-4296-8f9e-0f460e3decba)
