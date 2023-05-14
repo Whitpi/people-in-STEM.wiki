@@ -46,7 +46,17 @@ Patalpinti: people-in-STEM/Assets/Scripts/Movements/
 
 ## WallAppear.cs
 Šis script'as skirtas tam, kad įėjus į lygį, atsirastų nematoma siena, kuri neleistų išeiti už lygio ribų.
+
 ## playerWormMove.cs
+
+Pagrindinis žaidėjo veikėjo peliuko script'as. Valdo įvairias jo interakcijas su žaidimo aplinka. Pagrindinės funkcijos:
+* Resume() skirta bet kuriuo žaidimo metu atidaromo infolango "Continue" mygtuko valdymui.
+* GameStart() Numato, kad pradėjus naują lygį peliukas be žaidėjo įvesties iš kairio ekrano šono pro lygio duris įeis į lygi. Numatyta, kad pačiame pirmame lygyje taip pat automatiškai atsidarys informacijos langas su nuorodomis apie peliuko valdyma. 
+* GetHeldBookIcon() grąžina peliuko laikomos knygos ikonos spraitą rodymui žaidmo UI.
+* GetHeldBook() grąžina peliuko laikomos knygos informaciją reikalingą numatyti kirmino judėjimo animaciją.
+* DropBook() valdo knygos išmetimo mechaniką, kuomet peliuko laikoma knygą nulinama ir žaidimo erdvėje sukuriamas naujas tokios knygos egzempliorius.
+* TakeBook() valdo knygos paėmimo mechaniką, sunaikinant knygą žaidimo erdvėje ir užregistruojant knygos paėmimą peliuko objekte.
+* TikrintSprite(Vector2 direction) tikrina peliuko ėjimo kryptį ir pagal tai parenka vaizduojamą sprait'ą taip atvaizduojant peliuko pasisukimą judėjimo kryptimi.
 
 # Ne žaidėjo valdomų veikėjų (NPC) script'ai
 
