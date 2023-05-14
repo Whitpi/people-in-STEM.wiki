@@ -1,18 +1,18 @@
-Kol kas žaidimą sudaro 5 lygiai, kurie leidžia žaidėjui su kiekvienu lygiu vis labiau susipažinti su pačio žaidimo veikimu ir idėja.
+Kol kas žaidimą sudaro 5 lygiai, kurie leidžia žaidėjui kiekviename lygyje vis labiau susipažinti su pačio žaidimo veikimu ir idėja.
 
 # Pradžios meniu
-Tai langas, kurį mato žaidėjas pajungus žaidimą. Yra mygtukas "žaisti" ir mygtukas "apie", kurį paspaudus parodomos kitas langas, aprašantis trumpai žaidimą ir kitokią informaciją.
+Tai langas, kurį mato žaidėjas pajungus žaidimą. Yra mygtukas "žaisti" ir mygtukas "apie", kurį paspaudus parodomos kitas langas, trumpai aprašantis žaidimą ir kitokią informaciją.
 <br><br>
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/1eef18df-a75b-4610-86d8-ebe74a8811f1)
 
 # 1 lygis
-Tai pati žaidimo pradžia. Šiame lygyje nėra jokios kliūties. Jame žaidėjas yra supažindinamas su pagrindinėmis mechanikomis informaciniu langu. Taip žaidėjui yra suteikiama galimybė susipažinti su judėjimu bei išsiaiškinti, kad laiptai yra išėjimas.
+Tai pati žaidimo pradžia. Šiame lygyje nėra jokios kliūties. Jame žaidėjas yra supažindinamas su pagrindinėmis mechanikomis informaciniame lange. Taip žaidėjui yra suteikiama galimybė susipažinti su veikėjo judėjimu bei išsiaiškinti, kad laiptai yra išėjimas.
 ### Informacinis langas
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/b0c2a5f2-4353-482a-86cd-e780d9dc7bcd)
 ### Pirmo lygio išplanavimas
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/a19f056d-fc7a-402f-8c29-8fdad793ead6)
 # 2 lygis
-Šis lygis supažindina žaidėją su kirminu ir knyga. Šio lygio idėja yra paimti žalią knygą ir ją duoti kirminui. Kirminas pakreips uodegą į šalį ir pelytė galės pasiekti laiptus.
+Šis lygis supažindina žaidėją su kirminu ir knyga. Šio lygio idėja yra paimti žalią knygą ir ją duoti kirminui. Kirminas pakreips uodegą į šoną ir pelytė galės pasiekti laiptus.
 ### Antro lygio išplanavimas
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/c691daa7-4e0c-4062-8a51-6703fa38065c)
 # 3 lygis
@@ -28,7 +28,7 @@ Tai pati žaidimo pradžia. Šiame lygyje nėra jokios kliūties. Jame žaidėja
 ### Šnekantis NPC
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/73fbbb1b-5624-4322-a9b5-792f4a93094c)
 # 5 lygis
-Šiame lygyje iš pirmo žvilgsnio matoma viena knyga ir du kirminai. Tačiau vienas iš kirminų užkerta kelią pasiekti knygą. Šio lygio idėja tokia, kad knygos gali būti paslėptos už lentynų, todėl jų taip lengvai nepamatysi. Priartėjus prie knygos esančios už kairėje pusėje esančios lentynos, žaidimas indikuoja tai garsu, todėl žaidėjas yra skatinamas vaikštinėti ir tyrinėti. Taip pat šiame lygyje knygos yra geltonos - jos priverčia kirminus pajudėti į priekį.
+Šiame lygyje iš pirmo žvilgsnio matoma viena knyga ir du kirminai. Tačiau vienas iš kirminų užkerta kelią pasiekti knygą. Šio lygio idėja tokia, kad knygos gali būti paslėptos už lentynų, todėl jų taip lengvai nepamatysi. Priartėjus prie knygos, esančios už kairėje pusėje esančios lentynos, žaidimas indikuoja tai garsu, todėl žaidėjas yra skatinamas vaikštinėti ir tyrinėti. Taip pat šiame lygyje knygos yra geltonos - jos priverčia kirminus pajudėti į priekį.
 ### 5 lygio išplanavimas
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/a575b22a-88ce-4466-9c5e-c3d0732bec1d)
 ### Paslėptos knygos vieta
