@@ -4,7 +4,7 @@ Kirminų animacijos buvo kuriamos naudojant karkaso principą. Kaulais (angl. bo
 Kaulai su svoriais atrodė taip:<br><br>
 ![image](https://github.com/Whitpi/people-in-STEM/assets/126417431/8149d681-0d60-4ed5-8732-8b1e0736f0c8)
 <br><br>
-Turint karkasą buvo galima animuoti. Su animacijos įrankiu buvo suanimuotos 3 kirminų animacijos kadrų principų. Tada kiekviena animacija buvo priskirta skirtingų spalvų knygoms.
+Turint karkasą buvo galima animuoti. Su animacijos įrankiu buvo suanimuotos 3 kirminų animacijos kadrų principu. Tada kiekviena animacija buvo priskirta skirtingų spalvų knygoms.
 
 Visos animacijos padarytos taip, kad jas būtų galima pritaikyti visiems kirminams. Norint, kad animacija teisingai veiktų, nepriklausant nuo kirmino pozicijos ar pasisukimo scenoje, suanimuotą kirmino elementą ("žalias kirminas") reikėtų padėti po tuščiu elementu ("kirminas") ir erdvėje transformuoti ne suanimuotą kirminą, bet tą tuščią elementą. Taip išsprendžiama lokalių ir globalių koordinačių problema taikant animacijas.
 <br><br>
