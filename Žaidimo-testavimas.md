@@ -1,0 +1,3 @@
+Žaidimas pagrinde skirtas žaisti interneto puslapyje, todėl testavome jo veikimą skirtingose interneto naršyklėse (Mozilla Firefox, Chrome ir Microsoft Edge). Testavome praeidami kiekvieną lygį, ir tikrindami ar skirtingi lygio elementai veikia, kaip numatyta. Taip pat sekėme, koks žaidimo užsikrovimo laikas, norėdami užtikrinti, kad nėra kraštutinio atvejo, kur žaidimas neužsikrauna arba kraunasi labai lėtai, net esant normaliam interneto ryšiui.
+
+[Testavimo ataskaita](https://docs.google.com/spreadsheets/d/1n3omm53yDl9u1IsWfV3jq0JlfbI7xOhAF3QN4kuHHp4/edit#gid=0)
