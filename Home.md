@@ -10,4 +10,3 @@ Roberta Paulauskaite, IFZ-1/2
 Projekto metu buvo kuriamas kompiuterinias galvosūkių žaidimas ["Mousebrarian"](https://github.com/Whitpi/people-in-STEM/wiki/Apie-%C5%BEaidim%C4%85-%22Mousebrarian%22).
 
 Žaidimas yra patalpintas itch.io platformoje: ["Mousebrarian"](https://joanfrostjoan.itch.io/mousebrarian)
-Slaptažodis: STEM
